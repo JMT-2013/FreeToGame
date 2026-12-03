@@ -423,4 +423,4 @@ with catalogo:
 st.divider()
 st.write("Fuente de los datos: FreeToGame")
 st.link_button("Visitar FreeToGame",
-               "https://www.freetogame.com/")
+               "https://www.freetogame.com")
