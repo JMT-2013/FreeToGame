@@ -1,4 +1,3 @@
-
 import requests
 import pandas as pd
 import matplotlib.pyplot as plt
@@ -59,6 +58,10 @@ def preparar_datos(df):
                 "game_url"]
 
     df = df[columnas].copy()
+    print("Cantidad de géneros antes de la limpieza:", df["genre"].nunique())
+
+    df["genre"] = df["genre"].str.strip()
+    print("Cantidad de géneros después de la limpieza:", df["genre"].nunique())
 
     df["release_date"] = pd.to_datetime(
         df["release_date"],
